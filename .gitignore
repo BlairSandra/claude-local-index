@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Node
+node_modules/
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+# Data and logs
+*.log
+*.sqlite
+*.db
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

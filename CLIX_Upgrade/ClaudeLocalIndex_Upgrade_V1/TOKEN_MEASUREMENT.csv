@@ -1,0 +1,7 @@
+image,mode,input_tokens,output_tokens,notes
+photo_2026-10-10_05-34-33.jpg,manual,,,attach image manually; same question and model
+photo_2026-10-10_05-34-33.jpg,cloud,,,use search_images / MCP; same question and model
+photo_2026-10-10_08-19-57.jpg,manual,,,
+photo_2026-10-10_08-19-57.jpg,cloud,,,
+photo_2026-09-21_17-25-04.jpg,manual,,,
+photo_2026-09-21_17-25-04.jpg,cloud,,,
